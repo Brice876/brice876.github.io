@@ -1,19 +1,38 @@
-/* Base styles for the telephone input */
-input[type="tel"] {
-  padding: 8px;
-  font-size: 16px;
-  border: 2px solid #ccc;
-  border-radius: 4px;
-  outline: none;
-  transition: border-color 0.3s ease; /* Smooth transition when validation triggers */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background: linear-gradient(135deg, #6dd5ed, #2193b0);
+  color: white;
+}
+#countdown {
+  background: rgba(0, 0, 0, 0.7);
+  padding: 40px 60px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  text-align: center;
 }
 
-/* Applies a green border ONLY when the input satisfies the validation criteria */
-input[type="tel"]:valid {
-  border-color: #1fab59; /* Green color */
+#timer {
+  font-size: 3rem;
+  letter-spacing: 3px;
 }
 
-/* Optional: Applies a red border if the user inputs an invalid format */
-input[type="tel"]:invalid:not(:placeholder-shown) {
-  border-color: #e74c3c; /* Red color */
+.timer-unit {
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-top: 10px;
+  display: block;
+}
+@media (max-width: 600px) {
+  #timer {
+      font-size: 2rem;
+  }
+  .timer-unit {
+      font-size: 1rem;
+  }
 }
